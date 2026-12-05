@@ -4,24 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>ALBERTO WATCH | LUXURY TIME</title>
   <link rel="stylesheet" href="/bootstrap-5.3.9-dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="/html.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link
     href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap"
     rel="stylesheet">
-    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"> -->
-</head>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-<body>
+<body class="Home-body">
 
   <!-- ======TOP BAR START====== -->
   <div class="top-bar">
     <div class="container top-bar-inner">
 
       <a href="#home" class="top-logo">
-        <img src="/LOGO/alberto-logo-navy.png" alt="Logo">
+        <img src="/LOGO/alberto-logo-green.png" alt="Logo">
       </a>
 
       <p class="top-text">Timeless Elegance, Delivered to Your Doorstep</p>
@@ -86,23 +86,32 @@
           <source src="/pic and videos/Rado_Festive_all_products_2026_2560x1080_3.mp4" type="video/mp4">
         </video>
       </div>
-      </div>
-      </div>
+    </div>
+  </div>
 
-      <!-- =======carosel End========-->
-
-
+  <!-- =======carosel End========-->
 
 
-      <!-- =====Category cards start====== -->
 
-      <!-- ======CATEGORY CARDS START====== -->
-      <section class="py-5 bg-white">
+
+  
+      <!-- =====CATEGORY CARDS START====== -->
+      <section class="py-4 bg-white">
         <div class="container">
           <div class="row g-4 justify-content-center text-center">
 
+
             <div class="col-6 col-md-4 col-lg">
-              <a href="#men" class="text-decoration-none">
+              <a href="#Allwatch" onclick="showProducts('ALLwatch', this)" class="text-decoration-none">
+                <img src="/pic and videos/all watch.webp" alt="Men"
+                  class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
+                <h6 class="text-dark fw-medium text-uppercase mt-3">All Watches</h6>
+              </a>
+            </div>
+
+
+            <div class="col-6 col-md-4 col-lg">
+              <a href="#men" onclick="showProducts('Men', this)" class="text-decoration-none">
                 <img src="/pic and videos/card 1 men.webp" alt="Men"
                   class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
                 <h6 class="text-dark fw-medium text-uppercase mt-3">Men</h6>
@@ -110,7 +119,7 @@
             </div>
 
             <div class="col-6 col-md-4 col-lg">
-              <a href="#women" class="text-decoration-none">
+              <a href="#women" onclick="showProducts('Women', this)" class="text-decoration-none">
                 <img src="/pic and videos/card women pic.jfif" alt="Women"
                   class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
                 <h6 class="text-dark fw-medium text-uppercase mt-3">Women</h6>
@@ -118,7 +127,7 @@
             </div>
 
             <div class="col-6 col-md-4 col-lg">
-              <a href="#ceramic" class="text-decoration-none">
+              <a href="#ceramic" onclick="showProducts('Ceramic', this)" class="text-decoration-none">
                 <img src="/pic and videos/ceramic pic card.jfif" alt="Ceramic"
                   class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
                 <h6 class="text-dark fw-medium text-uppercase mt-3">Ceramic</h6>
@@ -126,15 +135,15 @@
             </div>
 
             <div class="col-6 col-md-4 col-lg">
-              <a href="#design" class="text-decoration-none">
+              <a href="#design" onclick="showProducts('Design', this)" class="text-decoration-none">
                 <img src="/pic and videos/card pic design.jfif" alt="Design"
-                  class="rounded-circle border border-2px p-2 object-fit-cover" style="width:160px; height:160px;">
+                  class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
                 <h6 class="text-dark fw-medium text-uppercase mt-3">Design</h6>
               </a>
             </div>
 
             <div class="col-6 col-md-4 col-lg">
-              <a href="#materials" class="text-decoration-none">
+              <a href="#materials" onclick="showProducts('Materials', this)" class="text-decoration-none">
                 <img src="/pic and videos/materials card.jfif" alt="Materials"
                   class="rounded-circle border border-2 p-2 object-fit-cover" style="width:160px; height:160px;">
                 <h6 class="text-dark fw-medium text-uppercase mt-3">Materials</h6>
@@ -149,90 +158,461 @@
 
 
 
-    
 
 
 
 
 
 
- <!-- ===============our collection start ======================= -->
-<section class="collection-section py-5">
-  <div class="container text-center">
-
-    <p class="section-label">OUR COLLECTION</p>
-    <h2 class="section-title">Premium Watches</h2>
-    <p class="section-desc mx-auto">
-      Discover our carefully curated selection of Vintage, Luxury, and Smart
-      Watches from world-renowned brands.
-    </p>
 
 
-    <div class="filter-bar d-flex flex-wrap justify-content-center gap-3 mt-5">
-      <button class="filter-btn active" data-filter="all">All Watches</button>
-      <button class="filter-btn" data-filter="luxury">Luxury</button>
-      <button class="filter-btn" data-filter="vintage">Vintage</button>
-      <button class="filter-btn" data-filter="smart">Smart Watches</button>
-      <button class="filter-btn" data-filter="sport">Sport</button>
-    </div>
 
-    
-    <div class="row g-4 mt-4">
-      <div class="col-md-6 col-lg-3 watch-item" data-category="luxury">
-        <div class="watch-card">
-          <span class="badge-tag">Best Seller</span>
-          <img src="/pic and videos/card 1.jfif" alt="Watch 1">
+      <!-- ========= swiper start========-->
+      <section class="py-5 bg-green text-center">
+        <h2 class="fw-light text-uppercase  mb-5">Our Favorite Timepieces</h2>
+
+        <div class="swiper fav-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="/pic and videos/watch 1 slide.avif" alt="Watch 1">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 2 slide.avif" alt="Watch 2">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 3 slide.avif" alt="Watch 3">
+              <div class="Watch-info">
+                <h6>Integral Limited Edition</h6>
+                <small>28.0 mm, Quartz, 90 g</small>
+                <p class="Price">PKR 43,900.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 4 slide.avif" alt="Watch 4">
+              <div class="Watch-info">
+                <h6>Integral 40-Year Anniversary Edition</h6>
+                <small>28.0 mm, Quartz, 89.3 g</small>
+                <p class="Price">PKR 30,800.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 5 slilde.avif" alt="Watch 5">
+              <div class="Watch-info">
+                <h6>Integral 40-Year Anniversary Edition</h6>
+                <small>38mm, Automatic, 80.3 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 6 slide.avif" alt="Watch 6">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 7 slide.avif" alt="Watch 7">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 8 slide.avif" alt="Watch 8">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 9 slide.avif" alt="Watch 9">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch  10 slide.avif" alt="Watch 10">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 11 slide.avif" alt="Watch 11">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 12 slide.avif" alt="Watch 12">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 13 slide.avif" alt="Watch 13">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 14 slide.avif" alt="Watch 14">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 15 slide.avif" alt="Watch 15">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+            <div class="swiper-slide"><img src="/pic and videos/watch 16 slide.avif" alt="Watch 16">
+              <div class="Watch-info">
+                <h6>DiaStar Origin Skeleton </h6>
+                <small>38mm, Automatic, 80 g</small>
+                <p class="Price">PKR 30,000.00</p>
+                <a href="#" class="discover-btn">Discover</a>
+              </div>
+            </div>
+
+          </div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </section>
+
+      <!--======swiper end=======  -->
+
+      <!-- ======Exploring cards======== -->
+
+      <div class="py-5">
+        <div class="container text-center">
+          <h2 class="text-uppercase  fw-light mb-4 ">
+            Explore Our collections
+          </h2>
+          <p class="mx-auto" style="max-width: 420px">
+            Alberto watch is known as the Master of Materials:
+            from high-tech ceramic to sapphire crystal and diamonds
+            to stainless steel, our innovative watches have no
+            boundaries when it comes to design. Feel and discover
+            the Alberto watch difference!
+
+          </p>
         </div>
       </div>
-  
-    </div>
-
-  </div>
-</section>
 
 
-<!-- ====================0ur collection end========================= -->
+      <div class="py-5">
+        <div class="container">
+          <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
 
 
 
 
+              <div class="carousel-item active">
 
-     
+                <div class="row g-3">
+                  <div class="col-md-4 collection-card">
+                    <img src="/pic and videos/explore collection card 1.avif" class="w-100" alt="Anatom">
+                    <h3 class="text-uppercase fw-bold mt-4">Anatom</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
 
-
-
-
-
-
-
-
-
+                  </div>
 
 
+                  <div class="col-md-4 collection-card">
+                    <video class="d-block w-100" autoplay muted loop playsinline poster="pic-and-videos/thumbnail.jpg">
+                      <source src="/pic and videos/explore video 1.mp4" type="video/mp4">
+                    </video>
+                    <h3 class="text-uppercase fw-bold mt-4">True Round</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
+                  </div>
+
+                  <div class="col-md-4 collection-card">
+                    <img src="/pic and videos/explore card 2.avif" class="w-100" alt="DiaStar">
+                    <h3 class="text-uppercase fw-bold mt-4">DiaStar</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
+                  </div>
+
+                </div>
+              </div>
+
+
+              <div class="carousel-item">
+                <div class="row g-3">
+                  <div class="col-md-4 collection-card">
+                    <img src="/pic and videos/explore card 2.avif" class="w-100" alt="DiaStar">
+                    <h3 class="text-uppercase fw-bold mt-4">DiaStar</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
+                  </div>
+
+
+
+                  <div class="col-md-4 collection-card">
+                    <img src="/pic and videos/explore card3.avif" class="w-100" alt="Anatom">
+                    <h3 class="text-uppercase fw-bold mt-4">True Square</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
+                  </div>
+
+                  <div class="col-md-4 collection-card">
+                    <img src="/pic and videos/explore card 4.avif" class="w-100" alt="Anatom">
+                    <h3 class="text-uppercase fw-bold mt-4">Centrix</h3>
+                    <a href="#" class="discover-btn">DISCOVER</a>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
 
 
 
 
 
 
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ====Explore card end==== -->
 
 
 
+      <!-- =====Banner start===== -->
+      <section class="py-5">
+        <div class="py-5">
+          <div class="container">
+            <h2 class="text-uppercase fw-bold text-center ">Elegance & glamour light up True Square Open Heart.</h2>
+            <video class="d-block w-100" autoplay muted loop playsinline poster="pic-and-videos/thumbnail.jpg">
+              <source src="/pic and videos/true_square_sparkling_16x9_2.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </section>
 
-       <!-- <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script>
-  new Swiper(".watchSwiper", {
-    slidesPerView: 3,
-    centeredSlides: true,
-    loop: true,
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    },
-  });
-</script> -->
+      <!-- ===Banner End -->
+
+      <!-- ===== TECHNOLOGY START ===== -->
+      <section id="technology" class="py-5">
+        <div class="container text-center">
+          <p class="mini-label">WHY ALBERTO</p>
+          <h2 class="sec-title">Crafted with Technology</h2>
+
+          <div class="row g-4 mt-3">
+            <div class="col-6 col-md-3">
+              <div class="feature-icon"><i class="fa-solid fa-gear"></i></div>
+              <h5 class="mt-3">Swiss Movement</h5>
+              <p>Precision mechanics that keep perfect time for years.</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+              <h5 class="mt-3">Sapphire Crystal</h5>
+              <p>Scratch-resistant glass with a flawless shine.</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-icon"><i class="fa-solid fa-droplet"></i></div>
+              <h5 class="mt-3">Water Resistant</h5>
+              <p>Built to handle splashes, rain and everyday life.</p>
+            </div>
+            <div class="col-6 col-md-3">
+              <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+              <h5 class="mt-3">2 Year Warranty</h5>
+              <p>Every watch is backed by our service promise.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== TECHNOLOGY END ===== -->
+
+      <!-- ===== OUR STORY START ===== -->
+      <section id="about" class="py-5">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-md-6">
+              <img src="/pic and videos/our story pic.txt" class="w-100 story-img" alt="Our story">
+            </div>
+            <div class="col-md-6">
+              <p class="mini-label">OUR STORY</p>
+              <h2 class="sec-title text-start">Timeless Elegance, Delivered to Your Doorstep</h2>
+              <p class="story-text">
+                Alberto Watches brings luxury timepieces and expert service together.
+                Every watch is chosen for its design, craftsmanship and lasting value.
+              </p>
+              <a href="#" class="btn-gold">LEARN MORE</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== OUR STORY END ===== -->
+
+      <!-- ===== REVIEWS START ===== -->
+      <section id="reviews" class="py-5">
+        <div class="container text-center">
+          <p class="mini-label">TESTIMONIALS</p>
+          <h2 class="sec-title">What Our Customers Say</h2>
+
+          <div class="row g-4 mt-3">
+            <div class="col-md-4">
+              <div class="review-card h-100">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Beautiful watch and very fast delivery. Exactly as shown."</p>
+                <h6>Muhammad Kashif</h6>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="review-card h-100">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Great quality for the price. The service was excellent."</p>
+                <h6>Haniya Khan</h6>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="review-card h-100">
+                <div class="stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p>"Bought it as a gift and they loved it. Highly recommended."</p>
+                <h6>Rimsha Khan</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+      <!-- ===== REVIEWS END ===== -->
+
+
+
+      <!-- ===== FOOTER START ===== -->
+      <footer class="site-footer">
+        <div class="container">
+          <div class="row g-5">
+
+            <!-- brand -->
+            <div class="col-lg-4 col-md-6">
+              <h3 class="footer-logo">Alberto<span>Watches</span></h3>
+              <p class="footer-text">
+                Timeless elegance, delivered to your doorstep. Luxury timepieces
+                and expert service you can trust.
+              </p>
+              <div class="footer-social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+              </div>
+            </div>
+
+            <!--   links -->
+            <div class="col-lg-2 col-md-6 col-6">
+              <h2 class="footer-title">Quick Links</h2>
+              <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Price List</a></li>
+                <li><a href="#about">About Us</a></li>
+              </ul>
+            </div>
+
+            <!-- contact -->
+            <div class="col-lg-3 col-md-6 col-6">
+              <h5 class="footer-title">Contact Us</h5>
+              <ul class="footer-contact">
+                <li><i class="fa-solid fa-location-dot"></i> Main Karachi, Pakistan</li>
+                <li><i class="fa-solid fa-phone"></i> +92 300 0000000</li>
+                <li><i class="fa-solid fa-envelope"></i> info@albertowatches.com</li>
+                <li><i class="fa-solid fa-clock"></i> Mon - Sat: 10am - 9pm</li>
+              </ul>
+            </div>
+
+            <!--  newsletter -->
+            <div class="col-lg-3 col-md-6">
+              <h5 class="footer-title">Stay Updated</h5>
+              <p class="footer-text">Subscribe for new arrivals and special offers.</p>
+              <form class="footer-form">
+                <input type="email" class="form-control" placeholder="Your email" required>
+                <button type="submit">Subscribe</button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+            <span>&copy; 2026 Alberto Watches. All rights reserved.</span>
+            <span>Store Locator &nbsp;|&nbsp; Privacy Policy &nbsp;|&nbsp; Terms</span>
+          </div>
+        </div>
+      </footer>
+      <!-- ===== FOOTER END ===== -->
+
+
+
 
       <script src="/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+
+
+      <script>
+        new Swiper('.fav-swiper', {
+          slidesPerView: 3,
+          centeredSlides: true,
+          loop: true,
+          speed: 600,
+          navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev'
+          }
+        });
+      </script>
 </body>
 
 </html>
