@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tech.css">
     <link rel="stylesheet" href="support.css">
@@ -91,7 +91,7 @@
                         </ul>
                     </li>
 
-                    <li><a href="#" class="nav-category active">TECHNOLOGY</a></li>
+                    <li><a href="#" class="nav-category">TECHNOLOGY</a></li>
                     <li><a href="#" class="nav-category">PRICE LIST</a></li>
                     <li><a href="#" class="nav-category">GALLERY</a></li>
                     <li><a href="#" class="nav-category">STORE LOCATOR</a></li>
@@ -99,9 +99,9 @@
                     <li class="dropdown-two">
                         <a href="support.html" class="nav-category active">SUPPORT ▾</a>
                         <ul class="dropdown">
-                            <li><a href="#">Services</a></li>
-                            <li><a href="#">Book AND Repair</a></li>
-                            <li><a href="#">FAQs</a></li>
+                            <li><a href="#services-section">Services</a></li>
+                            <li><a href="#book-section">Book AND Repair</a></li>
+                            <li><a href="#faq-section">FAQs</a></li>
 
                         </ul>
                     </li>
@@ -123,23 +123,23 @@
 
             <div class="carousel-item active">
                 <video class="d-block w-100 tech-video" autoplay muted loop playsinline preload="auto">
-                    <source src="" type="video/mp4">
+                    <source src="assets/images/Alberto_Support_Servant.mp4" type="video/mp4">
                 </video>
             </div>
 
         </div>
     </div>
 
-    <section class="core-services-section py-5">
+    <section class="core-services-section py-5" id="services-section">
         <div class="container">
-            <div class=" text-center mb-5" data-aos="fade-up">
-                <p class="services-subtitle">OUR CORE SERVICES</p>
-                <h2 class="services-title">Expert Care for Your Timepiece</h2>
+            <div class="text-center mb-5">
+                <p class="services-subtitle" data-aos="fade-down" data-aos-delay="100">OUR CORE SERVICES</p>
+                <h2 class="services-title" data-aos="fade-up" data-aos-delay="200">Expert Care for Your Timepiece</h2>
             </div>
 
             <div class="row g-4">
                 <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="100">
-                    <div class="service-card-active">
+                    <div class="service-card">
                         <div class="service-icon">
                             <i class="fa-solid fa-wrench"></i>
 
@@ -147,7 +147,7 @@
                         <h4 class="service-card-title">Watch Repair</h4>
                         <p class="service-card-desc">Battery and strap replacement, crystal and crown repair, and full
                             movement servicing.</p>
-                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                        <a href="#" class="btn-book-now">Book Now →</a>
 
                     </div>
 
@@ -163,7 +163,7 @@
                         <h4 class="service-card-title">Appraisal</h4>
                         <p class="service-card-desc">Written valuation of new, inherited and pre-owned timepieces for
                             insurance or sale.</p>
-                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                        <a href="#" class="btn-book-now">Book Now →</a>
                     </div>
 
                 </div>
@@ -178,7 +178,7 @@
                         <h4 class="service-card-title">Retail</h4>
                         <p class="service-card-desc">New watches from Michael Kors, Rolex, Citizen Eco-Drive, Bulova and
                             more.</p>
-                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                        <a href="#" class="btn-book-now">Book Now →</a>
                     </div>
 
                 </div>
@@ -194,7 +194,7 @@
                         <p class="service-card-desc">Warranty support, water-resistance testing, cleaning and polishing.
                         </p>
 
-                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                        <a href="#" class="btn-book-now">Book Now →</a>
                     </div>
 
                 </div>
@@ -206,6 +206,190 @@
         </div>
 
     </section>
+
+    <div class="service-desk-section py-5" id="book-section">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-12 col-md-6">
+                    <div class="mb-4" data-aos="fade-right">
+                        <p class="section-subtitle">SERVICE DESK</p>
+                        <h2 class="section-title">Book a repair or appraisal</h2>
+                        <div class="section-line">
+
+                            <span class="line-green"></span>
+                            <span class="line-gold"></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-box" data-aos="fade-up">
+                        <form>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full name *</label>
+                                    <input type="text" class="form-control custom-input" placeholder="Haniya Khan"
+                                        required>
+
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone *</label>
+                                    <input type="tel" class="form-control custom-input" placeholder="+92 300 1234567"
+                                        required>
+
+                                </div>
+
+                                <div class="div">
+                                    <label class="form-label">Email *</label>
+                                    <input type="email" class="form-control custom-input" placeholder="" required>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Service *</label>
+                                    <select class="form-select custom-input" required>
+                                        <option value="" selected disabled>Choose...</option>
+                                        <option value="repair">Watch Repair</option>
+                                        <option value="appraisal">Appraisal</option>
+                                        <option value="battery">Battery Replacement</option>
+                                        <option value="strap">Strap Change</option>
+                                    </select>
+
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label">Details *</label>
+                                    <textarea class="form-control custom-input" rows="5"
+                                        placeholder="Describe your issue or request..." required></textarea>
+
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="submit-btn">Submit request</button>
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-6" id="faq-section">
+                    <div class="mb-4" data-aos="fade-left">
+                        <p class="section-subtitle">HELP</p>
+                        <h2 class="section-title">Frequently asked questions</h2>
+                        <div class="section-line">
+                            <span class="line-green"></span>
+                            <span class="line-gold"></span>
+
+                        </div>
+
+                    </div>
+                    <!-- Q : 1 -->
+                    <div class="accordion custom-accordion" id="faqAccordion" data-aos="fade-up">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                    How often should a mechanical watch be serviced?
+                                </button>
+                            </h2>
+
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    A common guideline is every 3 to 5 years. Follow the maker's own recommendation for
+                                    your model.
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Q : 2 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                    Does an Eco-Drive watch need battery changes?
+                                </button>
+                            </h2>
+
+                            <div id="faq2" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    No, Eco-Drive watches use light to generate power and store it in a rechargeable
+                                    cell.
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Q : 3 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                    Can I swim with my watch?
+                                </button>
+                            </h2>
+
+                            <div id="faq3" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    It depends on the water resistance rating. Watches with 100m+ are usually safe for
+                                    swimming.
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Q : 4 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4">
+                                    What should I bring for an appraisal?
+                                </button>
+                            </h2>
+
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Please bring the watch, original boxes, papers, certificates, and previous service
+                                    records if available.
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Q : 5 -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq5">
+                                    How long does a repair take?
+                                </button>
+                            </h2>
+
+                            <div id="faq5" class="accordion-collapse collapse " data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    A standard battery or strap change takes 15-30 minutes. Full servicing can take 2 to
+                                    4 weeks.
+                                </div>
+
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
 
 
 
@@ -278,24 +462,11 @@
     </footer>
 
 
-
-
-
-
-
-
     <script src="assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
     <script src="support.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="java.js"></script>
 
-    <script>
-        AOS.init({
-            duration: 1000,
-            once: true, 
-            offset: 100,
-            easing: 'ease-out-cubic'
-        });
-    </script>
 </body>
 
 </html>

@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap"
         rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tech.css">
 
@@ -158,7 +158,7 @@
                 </div>
 
                 <div class="col-12 col-md-8 ">
-                    <div class="tech-content-box">
+                    <div class="tech-content-box" data-aos="fade-up" data-aos-delay="200">
                         <div id="mechanical" class="tech-tab-content" style="display: block;">
                             <h2 class="tech-title">Mechanical (Hand-wound)</h2>
                             <p class="tech-desc">A wound mainspring releases energy through a gear train, regulated by a
@@ -362,20 +362,11 @@
         </div>
     </footer>
 
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
-    <script>
-        AOS.init({
-            duration: 1000,
-            once: false,
-            offset: 100,
-            easing: 'ease-out-cubic'
-        });
-    </script>
-
     <script src="assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
     <script src="tech.js"></script>
+
+
 
 
 </body>
