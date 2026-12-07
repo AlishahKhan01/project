@@ -5,10 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Technology - Alberto Watch Company</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
     <link rel="stylesheet" href="style.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="tech.css">
 
 </head>
 
@@ -92,7 +95,7 @@
                     <li><a href="#" class="nav-category">STORE LOCATOR</a></li>
 
                     <li class="dropdown-two">
-                        <a href="javascript:void(0)" class="nav-category">SUPPORT ▾</a>
+                        <a href="support.html" class="nav-category">SUPPORT ▾</a>
                         <ul class="dropdown">
                             <li><a href="#">Services</a></li>
                             <li><a href="#">Book AND Repair</a></li>
@@ -111,30 +114,118 @@
 
     </nav>
 
-    <div class="Product-banner">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb">
-                            <li class="breadcrumb-title"><a href="#">Home </a></li>
-                            <li class="breadcrumb-title active" aria-current="page"> / Technology</li>
-                        </ol>
-                    </nav>
+    <!-- ======= Video Carousel Start ========-->
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-inner">
 
-                    <h1 class="banner-title">Technology</h1>
-
-                    <p class="banner-subtitle">How the watches and clocks in our collection keep time.</p>
-                </div>
+            <div class="carousel-item active">
+                <video class="d-block w-100 tech-video" autoplay muted loop playsinline preload="auto">
+                    <source src="assets/images/Alberto_Technology_Premium_NoLine_web.mp4" type="video/mp4">
+                </video>
             </div>
+
         </div>
     </div>
 
-    <div class="tech-section py-5">
+    <div class="tech-section py-4 mt-4">
         <div class="container">
             <div class="row">
                 <div class="col-12 col-md-4 mb-4 mb-md-0">
-                    <div class="tech-tab-list>
+                    <div class="tech-tabs-list">
+                        <a href="javascript:void(0)" class="tech-tab-btn active"
+                            onclick="openTechTab(event, 'mechanical')">
+                            <span> Mechanical (Hand-wound)</span>
+                        </a>
+                        <a href="javascript:void(0)" class="tech-tab-btn" onclick="openTechTab(event, 'automatic')">
+                            <span> Automatic Movement</span>
+                        </a>
+                        <a href="javascript:void(0)" class="tech-tab-btn" onclick="openTechTab(event, 'quartz')">
+                            <span> Quartz</span>
+                        </a>
+                        <a href="javascript:void(0)" class="tech-tab-btn" onclick="openTechTab(event, 'eco-drive')">
+                            <span> Eco-Drive (Light Powered)</span>
+                        </a>
+                        <a href="javascript:void(0)" class="tech-tab-btn"
+                            onclick="openTechTab(event, 'high-frequency')">
+                            <span> High-Frequency Quartz</span>
+                        </a>
+                        <a href="javascript:void(0)" class="tech-tab-btn" onclick="openTechTab(event, 'smart-watch')">
+                            <span> Smart Watch Platform</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="col-12 col-md-8 ">
+                    <div class="tech-content-box" data-aos="fade-up" data-aos-delay="200">
+                        <div id="mechanical" class="tech-tab-content" style="display: block;">
+                            <h2 class="tech-title">Mechanical (Hand-wound)</h2>
+                            <p class="tech-desc">A wound mainspring releases energy through a gear train, regulated by a
+                                balance wheel.</p>
+                            <ul class="tech-features">
+                                <li>No battery required</li>
+                                <li>Wound by turning the crown</li>
+                                <li>Serviceable for decades</li>
+                            </ul>
+                        </div>
+
+                        <div id="automatic" class="tech-tab-content" style="display: none;">
+                            <h2 class="tech-title">Automatic Movement</h2>
+                            <p class="tech-desc">Uses the movement of your wrist to generate energy. A rotor spins as
+                                you move, winding the mainspring automatically.</p>
+                            <ul class="tech-features">
+                                <li>No battery required</li>
+                                <li>Powered by wrist movement</li>
+                                <li>Power reserve up to 70 hours</li>
+                            </ul>
+                        </div>
+
+                        <div id="quartz" class="tech-tab-content" style="display: none;">
+                            <h2 class="tech-title">Quartz</h2>
+                            <p class="tech-desc">A battery drives a quartz crystal that vibrates 32,768 times a second
+                                to keep time.</p>
+                            <ul class="tech-features">
+                                <li>Highly accurate</li>
+                                <li>Low maintenance</li>
+                                <li>Affordable and slim</li>
+                            </ul>
+                        </div>
+
+                        <div id="eco-drive" class="tech-tab-content" style="display: none;">
+                            <h2 class="tech-title">Eco-Drive (Light Powered)</h2>
+                            <p class="tech-desc">Citizen's system converts natural and artificial light into energy
+                                stored in a rechargeable cell.</p>
+                            <ul class="tech-features">
+                                <li>Charges from any light</li>
+                                <li>No routine battery changes</li>
+                                <li>Keeps running in the dark on stored power</li>
+                            </ul>
+                        </div>
+
+                        <div id="high-frequency" class="tech-tab-content" style="display: none;">
+                            <h2 class="tech-title">High-Frequency Quartz</h2>
+                            <p class="tech-desc">A crystal vibrating at a higher rate, used by Bulova, improves
+                                precision and gives a smoother seconds hand.</p>
+                            <ul class="tech-features">
+                                <li>Greater precision</li>
+                                <li>Near-sweeping motion</li>
+                                <li>Quartz convenience</li>
+                            </ul>
+                        </div>
+
+                        <div id="smart-watch" class="tech-tab-content" style="display: none;">
+                            <h2 class="tech-title">Smart Watch Platform</h2>
+                            <p class="tech-desc">A processor, touch display and sensors connect to your phone over
+                                Bluetooth.</p>
+                            <ul class="tech-features">
+                                <li>Heart-rate and activity tracking</li>
+                                <li>Notifications and GPS on supported models</li>
+                                <li>Software updates</li>
+                            </ul>
+                        </div>
+
+
 
                     </div>
 
@@ -145,3 +236,137 @@
         </div>
 
     </div>
+
+    <div class="tech-models-section py-5">
+        <div class="container">
+            <div class="models-header mb-4" data-aos="fade-down" data-aos-duration="1000">
+                <p class="models-subtitle">IN OUR COLLECTION</p>
+                <h2 class="models-title" id="models-title">Models using Mechanical (Hand-wound)</h2>
+                <div class="models-line">
+                    <span class="line-green"></span>
+                    <span class="line-gold"></span>
+                </div>
+            </div>
+
+            <div class="row g-4 " id="models-container">
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="tech-product-card">
+                        <div class="tech-img-box">
+
+                            <img src="" alt="Watch Model 1">
+                        </div>
+                        <div class="tech-card-body">
+                            <p class="brand-name">BULOVA</p>
+                            <h5 class="model-name">1950s Officer</h5>
+                            <p class="price">US$ 493</p>
+                            <a href="#" class="view-details">VIEW DETAILS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="tech-product-card">
+                        <div class="tech-img-box">
+                            <img src="" alt="Watch Model 2">
+                        </div>
+                        <div class="tech-card-body">
+                            <p class="brand-name">BULOVA</p>
+                            <h5 class="model-name">Deco Cream 1962</h5>
+                            <p class="price">US$ 400</p>
+                            <a href="#" class="view-details">VIEW DETAILS</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="tech-product-card">
+                        <div class="tech-img-box">
+                            <img src="" alt="Watch Model 3">
+                        </div>
+                        <div class="tech-card-body">
+                            <p class="brand-name">ALBERTO</p>
+                            <h5 class="model-name">Oxblood Dress</h5>
+                            <p class="price">US$ 257</p>
+                            <a href="#" class="view-details">VIEW DETAILS</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-5">
+
+                <!-- brand -->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="footer-logo">Alberto<span>Watches</span></h3>
+                    <p class="footer-text">
+                        Timeless elegance, delivered to your doorstep. Luxury timepieces
+                        and expert service you can trust.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!--   links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h2 class="footer-title">Quick Links</h2>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Price List</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- contact -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> Main Karachi, Pakistan</li>
+                        <li><i class="fa-solid fa-phone"></i> +92 300 0000000</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@albertowatches.com</li>
+                        <li><i class="fa-solid fa-clock"></i> Mon - Sat: 10am - 9pm</li>
+                    </ul>
+                </div>
+
+                <!--  newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Stay Updated</h5>
+                    <p class="footer-text">Subscribe for new arrivals and special offers.</p>
+                    <form class="footer-form">
+                        <input type="email" class="form-control" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+                <span>&copy; 2026 Alberto Watches. All rights reserved.</span>
+                <span>Store Locator &nbsp;|&nbsp; Privacy Policy &nbsp;|&nbsp; Terms</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+    <script src="tech.js"></script>
+
+
+
+
+</body>

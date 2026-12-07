@@ -5,10 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products - Alberto Watch Company</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
 
 </head>
 
@@ -86,13 +89,13 @@
                         </ul>
                     </li>
 
-                   <li><a href="tech.html" class="nav-category">TECHNOLOGY</a></li>
+                    <li><a href="tech.html" class="nav-category">TECHNOLOGY</a></li>
                     <li><a href="#" class="nav-category">PRICE LIST</a></li>
                     <li><a href="#" class="nav-category">GALLERY</a></li>
                     <li><a href="#" class="nav-category">STORE LOCATOR</a></li>
 
                     <li class="dropdown-two">
-                        <a href="javascript:void(0)" class="nav-category">SUPPORT ▾</a>
+                        <a href="support.html" class="nav-category">SUPPORT ▾</a>
                         <ul class="dropdown">
                             <li><a href="#">Services</a></li>
                             <li><a href="#">Book AND Repair</a></li>
@@ -111,7 +114,7 @@
 
     </nav>
 
-    <div class="Product-banner">
+    <!-- <div class="Product-banner">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -127,6 +130,18 @@
                     <p class="banner-subtitle">Watches and clocks, grouped by product line-up.</p>
                 </div>
             </div>
+        </div>
+    </div> -->
+
+    <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <video class="d-block w-100 tech-video" autoplay muted loop playsinline preload="auto">
+                    <source src="assets/images/Alberto_Green_Laptop_2560x1080.mp4" type="video/mp4">
+                </video>
+            </div>
+
         </div>
     </div>
 
@@ -438,7 +453,7 @@
 
                     <!--  Card 4 -->
                     <div class="col-12 col-md-3">
-                        <div data-aos="fade-up" data-aos-delay="400" class="product-card smart alberto">
+                        <div data-aos="fade-up" data-aos-delay="300" class="product-card smart alberto">
                             <div class="img-wrapper">
                                 <img src="" alt="">
                             </div>
@@ -635,7 +650,7 @@
                     <!-- Card 5 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card clocks bulova">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/clocks 5.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Regulator Pendulum Clock</h5>
@@ -647,8 +662,8 @@
 
                     <!-- Card 6 -->
                     <div class="col-12 col-md-3">
-                        <div data-aos="fade-up" data-aos-delay="100" class="product-card clocks citizen">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                        <div data-aos="fade-up" data-aos-delay="0" class="product-card clocks citizen">
+                            <div class="img-wrapper"><img src="assets/images/clock 6.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">CITIZEN</p>
                                 <h5 class="model-name">Twin Bell Alarm</h5>
@@ -658,14 +673,77 @@
                         </div>
                     </div>
 
-                </div> 
-            </div> 
-        </div> 
-    </div> 
+                </div>
+            </div>
+        </div>
+    </div>
 
-   
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-5">
+                <!-- brand -->
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="footer-logo">Alberto<span>Watches</span></h3>
+                    <p class="footer-text">
+                        Timeless elegance, delivered to your doorstep. Luxury timepieces
+                        and expert service you can trust.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
 
-    
+                <!--   links -->
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h2 class="footer-title">Quick Links</h2>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">Price List</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- contact -->
+                <div class="col-lg-3 col-md-6 col-6">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-location-dot"></i> Main Karachi, Pakistan</li>
+                        <li><i class="fa-solid fa-phone"></i> +92 300 0000000</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@albertowatches.com</li>
+                        <li><i class="fa-solid fa-clock"></i> Mon - Sat: 10am - 9pm</li>
+                    </ul>
+                </div>
+
+                <!--  newsletter -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-title">Stay Updated</h5>
+                    <p class="footer-text">Subscribe for new arrivals and special offers.</p>
+                    <form class="footer-form">
+                        <input type="email" class="form-control" placeholder="Your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+                <span>&copy; 2026 Alberto Watches. All rights reserved.</span>
+                <span>Store Locator &nbsp;|&nbsp; Privacy Policy &nbsp;|&nbsp; Terms</span>
+            </div>
+        </div>
+    </footer>
+
+
+
+
 
 
 

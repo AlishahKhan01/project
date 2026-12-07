@@ -1,0 +1,376 @@
+.tech-section {
+    background: #ffffff;
+    padding-bottom: 60px;
+    padding-top: 40px;
+}
+
+.tech-tabs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tech-tab-btn {
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-left: 5px solid #cccccc;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+    cursor: pointer;
+}
+
+.tech-tab-btn span {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.tech-tab-btn:hover {
+    background-color: #f8f9fa;
+    border-color: #e0e0e0;
+    color: #01411c;
+    border-left: 5px solid #d4af37;
+}
+
+.tech-tab-btn:hover span {
+    transform: translateX(8px);
+}
+
+.tech-tab-btn.active {
+    background: #056432;
+    color: #ffffff;
+    border: 1px solid #056432;
+    border-left: 5px solid #d4af37;
+    font-weight: 600;
+}
+
+.tech-tab-btn.active span {
+    transform: translateX(8px);
+}
+
+.tech-content-box {
+    background-color: #f4f6f4;
+    border-top: 4px solid #d4af37;
+    padding: 40px;
+    height: 100%; 
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+}
+
+.tech-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    color: #01411c;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.tech-desc {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #2c2c2c;
+    margin-bottom: 25px;
+    max-width: 85%;
+    position: relative;
+    z-index: 2;
+}
+
+.tech-features {
+    list-style: none;
+    padding-left: 0;
+    position: relative;
+    z-index: 2;
+}
+
+.tech-features li {
+    font-size: 15px;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.tech-features li::before {
+    content: "•";
+    color: #2c2c2c;
+    font-size: 18px;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.tech-content-box::after {
+    content: "";
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 300px;
+    height: 300px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="none" stroke="%2301411c" stroke-width="2" opacity="0.1"/><circle cx="50" cy="50" r="30" fill="none" stroke="%2301411c" stroke-width="2" opacity="0.1"/><line x1="50" y1="5" x2="50" y2="95" stroke="%2301411c" stroke-width="2" opacity="0.1"/><line x1="5" y1="50" x2="95" y2="50" stroke="%2301411c" stroke-width="2" opacity="0.1"/><line x1="18" y1="18" x2="82" y2="82" stroke="%2301411c" stroke-width="2" opacity="0.1"/><line x1="18" y1="82" x2="82" y2="18" stroke="%2301411c" stroke-width="2" opacity="0.1"/></svg>');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.5;
+    pointer-events: none; 
+    animation: rotateGear 15s linear infinite; 
+}
+@keyframes rotateGear {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+@keyframes boxSlideUp {
+    0% {
+        opacity: 0;
+        transform: translateY(40px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); 
+    }
+}
+.animate-box {
+    animation: boxSlideUp 0.6s ease-out forwards;
+}
+
+@media (max-width: 767.98px) {
+    .tech-content-box {
+        padding: 20px;
+        margin-top: 20px;
+    }
+    .tech-desc {
+        max-width: 100%;
+    }
+}
+
+.tech-models-section {
+    background-color: #ffffff;
+    border-top: 1px solid #e0e0e0;
+}
+
+.models-header {
+    position: relative;
+}
+
+.models-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    color: #d4af37; 
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.models-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    color: #01411c;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.models-line {
+    width: 80px; 
+    height: 4px;
+    background: linear-gradient(90deg, #01411c 50%, #d4af37 50%); 
+    margin-bottom: 30px;
+}
+
+
+.tech-product-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.tech-product-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    border-color: #d4af37;
+}
+
+.tech-img-box {
+    background-color: #f1f4f0;
+    padding: 20px;
+    height: 220px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.tech-img-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.tech-product-card:hover .tech-img-box img {
+    transform: scale(1.08); 
+}
+
+.tech-card-body {
+    padding: 20px 15px;
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+.tech-card-body .brand-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.tech-card-body .model-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.tech-card-body .price {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #01411c;
+    margin-bottom: 15px;
+}
+
+.tech-card-body .view-details {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: #000;
+    text-decoration: none;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 2px;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+    display: inline-block; 
+    width: max-content; 
+}
+
+.tech-card-body .view-details:hover {
+    color: #d4af37;
+}
+
+/* footer start */
+
+.site-footer {
+  background: hsl(98, 68%, 14%);
+  color: #d9e4d0;
+  padding-top: 70px;
+  margin-top: 60px;
+  border-top: 4px solid #ffc107;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.footer-logo span { color: #ffc107; }
+
+.footer-text { line-height: 1.8; color: #c5d3ba; }
+
+.footer-title {
+  color: #ffc107;                                              
+  letter-spacing: 2px;                           
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 22px;
+  position: relative;
+}
+.footer-title::after {
+  content: "";
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: #ffc107;
+  margin-top: 10px;
+}
+
+.footer-links,
+.footer-contact { list-style: none; padding: 0; margin: 0; }
+.footer-links li,
+.footer-contact li { margin-bottom: 12px; }
+
+.footer-links a {
+  color: #d9e4d0;
+  text-decoration: none;
+  transition: all .3s;
+}
+.footer-links a:hover { color: #ffc107; padding-left: 6px; }
+
+.footer-contact i { color: #ffc107; width: 22px; }
+
+/* social icons */
+.footer-social { display: flex; gap: 12px; margin-top: 20px; }
+.footer-social a {
+  width: 42px; height: 42px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid #ffc107;
+  border-radius: 50%;
+  color: #ffc107;
+  text-decoration: none;
+  transition: all .3s;
+}
+.footer-social a:hover { background: #ffc107; color: hsl(98, 68%, 14%); }
+
+/* newsletter */
+.footer-form { display: flex; flex-direction: column; gap: 10px; }
+.footer-form .form-control {
+  background: transparent;
+  border: 1px solid #4d6b3a;
+  color: #fff;
+  padding: 12px 14px;
+}
+.footer-form .form-control::placeholder { color: #9fb592; }
+.footer-form .form-control:focus {
+  background: transparent;
+  color: #fff;
+  border-color: #ffc107;
+  box-shadow: none;
+}
+.footer-form button {
+  background: #ffc107;
+  color: hsl(98, 68%, 14%);
+  border: none;
+  padding: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: all .3s;
+}
+.footer-form button:hover { background: #fff; }
+
+
+.footer-bottom {
+  margin-top: 50px;
+  padding: 18px 0;
+  background: hsl(98, 68%, 10%);
+  color: #9fb592;
+  font-size: 15px;
+}
+
+

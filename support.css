@@ -1,0 +1,245 @@
+.core-services-section {
+    background-color: #f8f9fa;
+}
+
+.services-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.services-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    color: #01411c;
+    font-weight: 700;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    padding: 30px 20px;
+    height: 100%;
+    transition: all 0.4s ease;
+    border-top: 4px solid #01411c;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    opacity: 1;
+}
+
+.service-icon {
+    font-size: 35px;
+    color: #01411c;
+    margin-bottom: 20px;
+    transition: all 0.4s ease;
+}
+
+.service-card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 15px;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.service-card-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    transition: all 0.4s ease;
+    flex-grow: 1;
+}
+
+.btn-book-now {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #d4af37;
+    color: #000;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    width: max-content;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.4s ease;
+}
+
+.service-card:hover {
+    background-color: #01411c;
+    border-color: #01411c;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(1, 65, 28, 0.2);
+}
+
+.service-card:hover .service-icon,
+.service-card:hover .service-card-title,
+.service-card:hover .service-card-desc {
+    color: #ffffff;
+
+}
+
+.service-card:hover .btn-book-now {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.btn-book-now:hover {
+    background-color: #ffffff;
+    color: #01411c;
+}
+
+.service-desk-section {
+    background-color: #ffffff;
+}
+
+.section-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.section-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 36px;
+    color: #01411c;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.section-line {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 30px;
+}
+
+.section-line .line-green {
+    width: 40px;
+    height: 4px;
+    background-color: #01411c;
+}
+
+.section-line .line-gold {
+    width: 40px;
+    height: 4px;
+    background-color: #d4af37;
+
+}
+
+.form-box {
+    background-color: #f4f6f4;
+    padding: 30px;
+    border-top: 4px solid #01411c;
+}
+
+.form-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.custom-input {
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    padding: 10px 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #333;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+
+
+.custom-input:hover,
+.custom-input:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+    outline: none;
+}
+
+.custom-input::placeholder {
+    color: #9ca3af;
+}
+
+.submit-btn {
+    background-color: #01411c;
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 12px 30px;
+    border: 1px solid #01411c;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #d4af37;
+    border-color: #d4af37;
+    color: #000000;
+}
+
+.custom-accordion .accordion-item {
+    border: none !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+    background-color: transparent !important;
+    margin-bottom: 0
+}
+
+.custom-accordion .accordion-button {
+    background-color: transparent !important;
+    color: #000;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 20px 0;
+    box-shadow: none !important;
+    border: none !important;
+    outline: none !important;
+}
+
+.custom-accordion .accordion-button:hover {
+    background-color: transparent !important;
+    color: #01411c
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    color: #01411c !important;
+    background-color: transparent !important;
+}
+
+.custom-accordion .accordion-button::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath fill-rule='evenodd' d='M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2Z'/%3e%3c/svg%3e");
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.custom-accordion .accordion-button:not(.collapsed)::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2301411c'%3e%3cpath fill-rule='evenodd' d='M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2Z'/%3e%3c/svg%3e");
+    transform: scale(0.8) rotate(45deg);
+}
+
+.custom-accordion .accordion-body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    padding: 0 0 20px 0;
+}
