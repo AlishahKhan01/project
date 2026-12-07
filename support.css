@@ -1,0 +1,100 @@
+.core-services-section{
+    background-color:  #f8f9fa;
+}
+
+.services-subtitle{
+    font-family: 'Montserrat', sans-serif;
+    color: #d4af37; 
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.services-title{
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 32px;
+    color: #01411c; 
+    font-weight: 700;
+}
+
+.service-card {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    padding: 30px 20px;
+    height: 100%;
+    transition: all 0.4s ease;
+    border-top: 4px solid #01411c; 
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    opacity: 1;
+}
+
+.service-icon{
+    font-size: 35px;
+    color: #01411c; 
+    margin-bottom: 20px;
+    transition: all 0.4s ease;
+}
+
+.service-card-title{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #000;
+    margin-bottom: 15px;
+    font-weight: 600;
+    transition: all 0.4s ease;
+}
+
+.service-card-desc{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    transition: all 0.4s ease;
+    flex-grow: 1; 
+}
+
+.btn-book-now{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #d4af37;
+    color: #000;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+    width: max-content;
+    opacity: 0; 
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.4s ease;
+}
+
+.service-card:hover{
+    background-color: #01411c; 
+    border-color: #01411c;
+    transform: translateY(-5px); 
+    box-shadow: 0 15px 30px rgba(1, 65, 28, 0.2);
+}
+
+.service-card:hover .service-icon,
+.service-card:hover .service-card-title,
+.service-card:hover .service-card-desc{
+    color: #ffffff; 
+
+}
+
+.service-card:hover .btn-book-now{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.btn-book-now:hover{
+    background-color: #ffffff;
+    color: #01411c;
+}

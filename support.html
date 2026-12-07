@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tech.css">
     <link rel="stylesheet" href="support.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
 <body>
@@ -90,13 +91,13 @@
                         </ul>
                     </li>
 
-                    <li><a href="tech.html" class="nav-category active">TECHNOLOGY</a></li>
+                    <li><a href="#" class="nav-category active">TECHNOLOGY</a></li>
                     <li><a href="#" class="nav-category">PRICE LIST</a></li>
                     <li><a href="#" class="nav-category">GALLERY</a></li>
                     <li><a href="#" class="nav-category">STORE LOCATOR</a></li>
 
                     <li class="dropdown-two">
-                        <a href="javascript:void(0)" class="nav-category">SUPPORT ▾</a>
+                        <a href="support.html" class="nav-category active">SUPPORT ▾</a>
                         <ul class="dropdown">
                             <li><a href="#">Services</a></li>
                             <li><a href="#">Book AND Repair</a></li>
@@ -128,6 +129,89 @@
 
         </div>
     </div>
+
+    <section class="core-services-section py-5">
+        <div class="container">
+            <div class=" text-center mb-5" data-aos="fade-up">
+                <p class="services-subtitle">OUR CORE SERVICES</p>
+                <h2 class="services-title">Expert Care for Your Timepiece</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card-active">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-wrench"></i>
+
+                        </div>
+                        <h4 class="service-card-title">Watch Repair</h4>
+                        <p class="service-card-desc">Battery and strap replacement, crystal and crown repair, and full
+                            movement servicing.</p>
+                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+
+                    </div>
+
+                </div>
+
+                <!-- card 2 -->
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                        </div>
+                        <h4 class="service-card-title">Appraisal</h4>
+                        <p class="service-card-desc">Written valuation of new, inherited and pre-owned timepieces for
+                            insurance or sale.</p>
+                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                    </div>
+
+                </div>
+
+                <!-- card 3 -->
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-regular fa-clock"></i>
+
+                        </div>
+                        <h4 class="service-card-title">Retail</h4>
+                        <p class="service-card-desc">New watches from Michael Kors, Rolex, Citizen Eco-Drive, Bulova and
+                            more.</p>
+                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                    </div>
+
+                </div>
+
+                <!-- card 4 -->
+                <div class="col-12 col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+
+                        </div>
+                        <h4 class="service-card-title">After-Sales Care</h4>
+                        <p class="service-card-desc">Warranty support, water-resistance testing, cleaning and polishing.
+                        </p>
+
+                        <a href="#" class="btn-book-now">Book Now &rarr;</a>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
 
     <footer class="site-footer">
         <div class="container">
@@ -201,8 +285,17 @@
 
 
     <script src="assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
-    <script src="tech.js"></script>
+    <script src="support.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true, 
+            offset: 100,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 </body>
 
 </html>
