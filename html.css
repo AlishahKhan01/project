@@ -534,7 +534,7 @@
   margin-bottom: 20px;
 }
 
-/* technology */
+
 .feature-icon {
   width: 80px; height: 80px;
   margin: 0 auto;
@@ -547,7 +547,7 @@
 #technology h5 { color: var(--dark-green); font-weight: 600; }
 #technology p  { color: #444; }
 
-/* story */
+
 .story-img { height: 420px; object-fit: cover; border-radius: 12px; }
 .story-text { color: #333; line-height: 1.8; font-size: 1.1rem; }
 .btn-gold {
@@ -562,7 +562,6 @@
 }
 .btn-gold:hover { background: var(--gold); color: var(--dark-green); }
 
-/* reviews */
 .review-card {
   background: #fff;
   border: 1px solid #e6c86e;

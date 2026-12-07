@@ -54,7 +54,7 @@ function setActive(button) {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-    // 1. Navbar main links (Home, Technology etc.) aur Dropdown toggle handling
+   
     document.querySelectorAll('.nav-category').forEach(link => {
         link.addEventListener('click', function (e) {
             if (this.parentElement.classList.contains('dropdown-one') ||
@@ -79,24 +79,23 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
-    // 2. Dropdown ke andar wali links (Luxury, Vintage etc.) ka active state
-    // Yahan humne koi rok (preventDefault) nahi lagayi, browser link khud kholega.
+   
     document.querySelectorAll('.dropdown a').forEach(link => {
         link.addEventListener('click', function (e) {
             document.querySelectorAll('.dropdown a').forEach(l => l.classList.remove('active-dropdown-item'));
             this.classList.add('active-dropdown-item');
-            // Yahan href kaam karega
+          
         });
     });
 
-    // 3. Dropdown ke bahar click karne par dropdown band karna
+   
     document.addEventListener('click', function (e) {
         if (!e.target.closest('.dropdown-one') && !e.target.closest('.dropdown-two')) {
             document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('show'));
         }
     });
 
-    // 4. URL se aayi hui category ko check karna (Aapka naya code yahan add kiya gaya hai)
+    
     const urlParams = new URLSearchParams(window.location.search);
     const categoryParam = urlParams.get('category');
 
