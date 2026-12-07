@@ -675,6 +675,26 @@
 
 
 
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.fav-swiper {
+  overflow: hidden;
+}
+section.bg-green {
+  overflow: hidden;
+}
+html, body {
+  overflow-x: clip;
+}
+
 
 
 
