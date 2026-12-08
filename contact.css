@@ -368,7 +368,7 @@
 
 .footer-contact i { color: #ffc107; width: 22px; }
 
-/* social icons */
+
 .footer-social { display: flex; gap: 12px; margin-top: 20px; }
 .footer-social a {
   width: 42px; height: 42px;
@@ -381,7 +381,6 @@
 }
 .footer-social a:hover { background: #ffc107; color: hsl(98, 68%, 14%); }
 
-/* newsletter */
 .footer-form { display: flex; flex-direction: column; gap: 10px; }
 .footer-form .form-control {
   background: transparent;
@@ -433,7 +432,7 @@
     margin-bottom: 24px;
 }
 
-/* info cards */
+
 .ct-card {
     height: 100%;
     background: #ffffff;
@@ -456,7 +455,7 @@
 .ct-card h5 { font-family: 'Playfair Display', serif; color: #01411c; margin-bottom: 6px; }
 .ct-card p { font-family: 'Montserrat', sans-serif; font-size: 14px; color: #555; margin: 0; word-break: break-word; }
 
-/* form */
+
 .ct-form-box {
     background: #ffffff;
     border: 1px solid #e5e5e5;
@@ -495,7 +494,7 @@
 }
 .ct-btn:hover { background: #d4af37; color: #01411c; }
 
-/* thank-you message: chhupa rehta hai, URL mein #sent aate hi nazar aata hai */
+
 .ct-msg {
     display: none;
     font-family: 'Montserrat', sans-serif;
@@ -505,7 +504,7 @@
 .ct-msg:target { display: block; }
 .ct-msg.ok { color: #01411c; font-weight: 600; }
 
-/* side panel */
+
 .ct-side {
     height: 100%;
     background: radial-gradient(circle at 50% 0%, #02581f, #01411c 55%, #012b12);
