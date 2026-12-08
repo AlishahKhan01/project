@@ -176,6 +176,10 @@ function sortCards(sortType, sortName) {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+<<<<<<< HEAD
+   
+=======
+>>>>>>> 7057d7939a6eef284992c205dbfc6d360b0ecc3f
     document.querySelectorAll('.nav-category').forEach(link => {
         link.addEventListener('click', function (e) {
             if (this.parentElement.classList.contains('dropdown-one') || this.parentElement.classList.contains('dropdown-two')) {
@@ -199,20 +203,36 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     });
 
+<<<<<<< HEAD
+   
+=======
+>>>>>>> 7057d7939a6eef284992c205dbfc6d360b0ecc3f
     document.querySelectorAll('.dropdown a').forEach(link => {
         link.addEventListener('click', function (e) {
             document.querySelectorAll('.dropdown a').forEach(l => l.classList.remove('active-dropdown-item'));
             this.classList.add('active-dropdown-item');
+<<<<<<< HEAD
+          
         });
     });
 
+   
+=======
+        });
+    });
+
+>>>>>>> 7057d7939a6eef284992c205dbfc6d360b0ecc3f
     document.addEventListener('click', function (e) {
         if (!e.target.closest('.dropdown-one') && !e.target.closest('.dropdown-two')) {
             document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('show'));
         }
     });
 
+<<<<<<< HEAD
+    
+=======
    
+>>>>>>> 7057d7939a6eef284992c205dbfc6d360b0ecc3f
     const urlParams = new URLSearchParams(window.location.search);
     const categoryParam = urlParams.get('category');
     if (categoryParam) {
