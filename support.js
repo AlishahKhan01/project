@@ -28,15 +28,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
-window.addEventListener('load', function() {
+window.addEventListener('load', function () {
     AOS.init({
         duration: 1000,
         once: true,
         offset: 120,
         easing: 'ease-out-cubic'
     });
-    
-    setTimeout(function() {
+
+    setTimeout(function () {
         AOS.refreshHard();
-    }, 200); 
-});
+    }, 200);
+});  

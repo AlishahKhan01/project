@@ -1,0 +1,126 @@
+.contact-form-box {
+    background-color: #f8f9fa;
+}
+
+.contact-form-box {
+    background: rgba(244, 246, 244, 0.85);
+    padding: 50px;
+    border-radius: 12px;
+    border-top: 4px solid #01411c;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+.contact-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    color: #d4af37;
+    /* Golden */
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px
+}
+
+.contact-title {
+    font-family: 'Playfair Display', serif;
+    color: #01411c;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.form-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+
+}
+
+.custom-input {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    padding: 12px 15px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.custom-input:hover,
+.custom-input:focus {
+    border-color: #d4af37 !important;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+    outline: none;
+}
+
+.form-check-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #555;
+}
+
+.btn-submit{
+    background: transparent;
+    border: 2px solid #01411c;
+    color: #01411c;
+    padding: 12px 40px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+}
+
+.btn-submit-hover{
+    background: #01411c;
+    color: #ffffff;
+}
+
+.info-card{
+    padding: 30px 20px;
+    background: transparent;
+}
+
+.icon-wrapper{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px auto;
+    font-size: 24px;
+}
+
+.bg-pink{ background-color: #fce4ec; color: #e91e63;}
+.bg-purple { background-color: #f3e5f5; color: #9c27b0; }
+.bg-blue { background-color: #e3f2fd; color: #2196f3; }
+
+.info-card h4{
+    font-family: 'Playfair Display', serif;
+    color: #01411c;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.info-sub{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 5px;
+}
+
+.info-main {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}

@@ -24,20 +24,6 @@ function openTechTab(evt, tabName) {
     }
 }
 
-
-// window.addEventListener('load', function() {
-//     AOS.init({
-//         duration: 1000,
-//         once: true,
-//         offset: 120,
-//         easing: 'ease-out-cubic'
-//     });
-    
-//     setTimeout(function() {
-//         AOS.refreshHard();
-//     }, 200); 
-// });
-
 document.addEventListener("DOMContentLoaded", function () {
     const dropdownLinks = document.querySelectorAll('.dropdown-two .dropdown a');
 

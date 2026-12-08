@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="assets/bootstrap-5.3.8-dist/css/bootstrap.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
@@ -25,7 +26,7 @@
 
             </div>
             <div class="col-md-6 col-12 text-center text-md-end mt-1 mt-md-0">
-                <a class="top-bar-right" href="#">Site Map</a>
+                <a class="top-bar-right" href="sitemap.html">Site Map</a>
 
             </div>
         </div>
@@ -76,36 +77,36 @@
             </button>
             <div class="collapse navbar-collapse" id="mainNav">
                 <ul class="nav-menu w-100 mb-0 mt-0">
-                    <li><a href="#" class="nav-category">HOME</a></li>
+                    <li><a href="index.html" class="nav-category">HOME</a></li>
+
                     <li class="dropdown-one">
-                        <a href="javascript:void(0)" class="nav-category">PRODUCTS ▾</a>
+                        <a href="products.html" class="nav-category active">PRODUCTS ▾</a>
                         <ul class="dropdown">
-                            <li><a href="javascript:void(0)" onclick="navFilter('All')">All Products</a></li>
-                            <li><a href="javascript:void(0)" onclick="navFilter('Luxury')">Luxury</a></li>
-                            <li><a href="javascript:void(0)" onclick="navFilter('Vintage')">Vintage</a></li>
-                            <li><a href="javascript:void(0)" onclick="navFilter('Smart Watches')">Smart</a></li>
-                            <li><a href="javascript:void(0)" onclick="navFilter('Fashion')">Fashion</a></li>
-                            <li><a href="javascript:void(0)" onclick="navFilter('Clocks')">Clocks</a></li>
+                            <li><a href="products.html">All Products</a></li>
+                            <li><a href="products.html">Luxury</a></li>
+                            <li><a href="products.html">Vintage</a></li>
+                            <li><a href="products.html">Smart</a></li>
+                            <li><a href="products.html">Fashion</a></li>
+                            <li><a href="products.html">Clocks</a></li>
                         </ul>
                     </li>
 
                     <li><a href="tech.html" class="nav-category">TECHNOLOGY</a></li>
-                    <li><a href="#" class="nav-category">PRICE LIST</a></li>
-                    <li><a href="#" class="nav-category">GALLERY</a></li>
-                    <li><a href="#" class="nav-category">STORE LOCATOR</a></li>
+                    <li><a href="products.html" class="nav-category">PRICE LIST</a></li>
+                    <li><a href="gallery.html" class="nav-category">GALLERY</a></li>
+                    <li><a href="store-locator.html" class="nav-category">STORE LOCATOR</a></li>
 
                     <li class="dropdown-two">
                         <a href="support.html" class="nav-category">SUPPORT ▾</a>
                         <ul class="dropdown">
-                            <li><a href="#">Services</a></li>
-                            <li><a href="#">Book AND Repair</a></li>
-                            <li><a href="#">FAQs</a></li>
-
+                            <li><a href="support.html#services-section">Services</a></li>
+                            <li><a href="support.html#book-section">Book AND Repair</a></li>
+                            <li><a href="support.html#faq-section">FAQs</a></li>
                         </ul>
                     </li>
 
-                    <li><a href="#" class="nav-category">ABOUT US</a></li>
-                    <li><a href="#" class="nav-category">CONTACT US</a></li>
+                    <li><a href="about.html" class="nav-category">ABOUT US</a></li>
+                    <li><a href="contact.html" class="nav-category">CONTACT US</a></li>
 
                 </ul>
             </div>
@@ -113,25 +114,6 @@
 
 
     </nav>
-
-    <!-- <div class="Product-banner">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <nav aria-label="breadcrumb">
-                        <ol class="breadcrumb">
-                            <li class="breadcrumb-title"><a href="#">Home </a></li>
-                            <li class="breadcrumb-title active" aria-current="page"> / All Products</li>
-                        </ol>
-                    </nav>
-
-                    <h1 class="banner-title">All Products</h1>
-
-                    <p class="banner-subtitle">Watches and clocks, grouped by product line-up.</p>
-                </div>
-            </div>
-        </div>
-    </div> -->
 
     <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
         <div class="carousel-inner">
@@ -225,13 +207,13 @@
                 <div class="header-section d-flex justify-content-between align-items-center mt-3 mb-4">
                     <h2 class="header-title">Luxury</h2>
                     <a href="javascript:void(0)" onclick="filterCategory('luxury')" class="view-lineup-link">View
-                        line-up &rarr;</a>
+                        line-up →</a>
                 </div>
 
                 <div class="row g-4 mt-1">
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card luxury rolex">
-                            <div class="img-wrapper"><img src="assets/images/" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 1.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ROLEX</p>
                                 <h5 class="model-name">Gold Reserve 40</h5>
@@ -244,7 +226,7 @@
                     <!-- Card 2 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="100" class="product-card luxury rolex">
-                            <div class="img-wrapper"><img src="assets/images/LUXURY 2 .png" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 2.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ROLEX</p>
                                 <h5 class="model-name">Classic Steel 36</h5>
@@ -257,7 +239,7 @@
                     <!-- Card 3 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="200" class="product-card luxury bulova">
-                            <div class="img-wrapper"><img src="assets/images/LUXURY 3.png" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 3.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Heritage Rose 39</h5>
@@ -270,7 +252,7 @@
                     <!-- Card 4 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="300" class="product-card luxury bulova">
-                            <div class="img-wrapper"><img src="assets/images/LUXURY 4.png" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 4.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Precision Noir</h5>
@@ -283,7 +265,7 @@
                     <!-- Card 5 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card luxury alberto">
-                            <div class="img-wrapper"><img src="assets/images/luxury 5.png" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 5.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Emerald Reserve</h5>
@@ -296,7 +278,7 @@
                     <!-- Card 6 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card luxury citizen">
-                            <div class="img-wrapper"><img src="assets/images/LUXURY 6 .png" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/luxury 6.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">CITIZEN</p>
                                 <h5 class="model-name">Ivory Dress Slim</h5>
@@ -313,14 +295,14 @@
                 <div class="header-section d-flex justify-content-between align-items-center mb-4">
                     <h2 class="header-title">Vintage</h2>
                     <a href="javascript:void(0)" onclick="filterCategory('vintage')" class="view-lineup-link">View
-                        line-up &rarr;</a>
+                        line-up →</a>
                 </div>
 
                 <div class="row g-4">
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card vintage bulova">
                             <div class="img-wrapper">
-                                <img src="" alt="">
+                                <img src="assets/images/vintage 1.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
@@ -334,7 +316,7 @@
                     <!--  Card 2 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="100" class="product-card vintage bulova">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/vintage 2.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Deco Cream 1962</h5>
@@ -347,7 +329,7 @@
                     <!-- Card 3 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="200" class="product-card vintage citizen">
-                            <div class="img-wrapper"><img src="" alt="">
+                            <div class="img-wrapper"><img src="assets/images/vintage 3.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">CITIZEN</p>
@@ -362,7 +344,7 @@
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="300" class="product-card vintage alberto">
                             <div class="img-wrapper">
-                                <img src="" alt="">
+                                <img src="assets/images/vintage 4.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
@@ -376,7 +358,7 @@
                     <!--  Card 5 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card vintage alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/vintage 5.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Oxblood Dress</h5>
@@ -389,7 +371,7 @@
                     <!--  Card 6 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card vintage rolex">
-                            <div class="img-wrapper"><img src="" alt="">
+                            <div class="img-wrapper"><img src="assets/images/vintage 6.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ROLEX</p>
@@ -408,14 +390,14 @@
                 <div class="header-section d-flex justify-content-between align-items-center mb-4">
                     <h2 class="header-title">Smart Watches</h2>
                     <a href="javascript:void(0)" onclick="filterCategory('smart watches')" class="view-lineup-link">View
-                        line-up &rarr;</a>
+                        line-up →</a>
 
                 </div>
 
                 <div class="row g-4">
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card smart michael-kors">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/smart 1.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
                                 <h5 class="model-name">Gen Access Rose</h5>
@@ -428,7 +410,7 @@
                     <!--  Card 2 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="100" class="product-card smart michael-kors">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/smart 2.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
                                 <h5 class="model-name">Gen Access Black</h5>
@@ -441,7 +423,7 @@
                     <!--  Card 3 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="200" class="product-card smart citizen">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/smart 3.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">CITIZEN</p>
                                 <h5 class="model-name">CZ Connect</h5>
@@ -455,7 +437,7 @@
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="300" class="product-card smart alberto">
                             <div class="img-wrapper">
-                                <img src="" alt="">
+                                <img src="assets/images/smart 4.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
@@ -469,7 +451,7 @@
                     <!--  Card 5 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card smart alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/smart 5.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Alberto Pulse Pro</h5>
@@ -482,7 +464,7 @@
                     <!--  Card 6 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card smart michael-kors">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/smart 6.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
                                 <h5 class="model-name">Active Gold</h5>
@@ -499,14 +481,14 @@
                 <div class="header-section d-flex justify-content-between align-items-center mb-4">
                     <h2 class="header-title">Fashion</h2>
                     <a href="javascript:void(0)" onclick="filterCategory('fashion')" class="view-lineup-link">View
-                        line-up &rarr;</a>
+                        line-up →</a>
 
                 </div>
 
                 <div class="row g-4">
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card fashion michael-kors">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/fashion 1.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
                                 <h5 class="model-name">Lexington Gold</h5>
@@ -519,7 +501,7 @@
                     <!--  Card 2 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="100" class="product-card fashion michael-kors">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/fashion 2.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
                                 <h5 class="model-name">Runway Rose</h5>
@@ -532,7 +514,7 @@
                     <!--  Card 3 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="200" class="product-card fashion michael-kors">
-                            <div class="img-wrapper"><img src="" alt="">
+                            <div class="img-wrapper"><img src="assets/images/fashion 3.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">MICHAEL KORS</p>
@@ -546,7 +528,7 @@
                     <!--  Card 4 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="300" class="product-card fashion citizen">
-                            <div class="img-wrapper"><img src="" alt="">
+                            <div class="img-wrapper"><img src="assets/images/fashion 4.svg" alt="">
                             </div>
                             <div class="card-body-custom">
                                 <p class="brand-name">CITIZEN</p>
@@ -560,7 +542,7 @@
                     <!--  Card 5 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card fashion bulova">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/fashion 5.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Sutton Pearl</h5>
@@ -573,7 +555,7 @@
                     <!--  Card 6 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card fashion alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/fashion 6.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Minimal Tan</h5>
@@ -592,13 +574,13 @@
                 <div class="header-section d-flex justify-content-between align-items-center mb-4">
                     <h2 class="header-title">Clocks</h2>
                     <a href="javascript:void(0)" onclick="filterCategory('clocks')" class="view-lineup-link">View
-                        line-up &rarr;</a>
+                        line-up →</a>
                 </div>
 
                 <div class="row g-4">
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="0" class="product-card clocks alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/clock 1.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Grand Station Wall Clock</h5>
@@ -611,7 +593,7 @@
                     <!-- Card 2 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="100" class="product-card clocks alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/clock 2.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Emerald Gallery Wall Clock</h5>
@@ -624,7 +606,7 @@
                     <!-- Card 3 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="200" class="product-card clocks bulova">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/clock 3.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">BULOVA</p>
                                 <h5 class="model-name">Westminster Mantel Clock</h5>
@@ -637,7 +619,7 @@
                     <!-- Card 4 -->
                     <div class="col-12 col-md-3">
                         <div data-aos="fade-up" data-aos-delay="300" class="product-card clocks alberto">
-                            <div class="img-wrapper"><img src="" alt=""></div>
+                            <div class="img-wrapper"><img src="assets/images/clock 4.svg" alt=""></div>
                             <div class="card-body-custom">
                                 <p class="brand-name">ALBERTO</p>
                                 <h5 class="model-name">Oak Arch Mantel Clock</h5>
@@ -700,12 +682,12 @@
                 <div class="col-lg-2 col-md-6 col-6">
                     <h2 class="footer-title">Quick Links</h2>
                     <ul class="footer-links">
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">Products</a></li>
-                        <li><a href="#technology">Technology</a></li>
-                        <li><a href="#">Gallery</a></li>
-                        <li><a href="#">Price List</a></li>
-                        <li><a href="#about">About Us</a></li>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="tech.html">Technology</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="products.html">Price List</a></li>
+                        <li><a href="about.html">About Us</a></li>
                     </ul>
                 </div>
 
@@ -735,8 +717,11 @@
 
         <div class="footer-bottom">
             <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
-                <span>&copy; 2026 Alberto Watches. All rights reserved.</span>
-                <span>Store Locator &nbsp;|&nbsp; Privacy Policy &nbsp;|&nbsp; Terms</span>
+                <span>
+                    <a href="store-locator.html">Store Locator</a> &nbsp;|&nbsp;
+                    <a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp;
+                    <a href="terms.html">Terms</a>
+                </span>
             </div>
         </div>
     </footer>

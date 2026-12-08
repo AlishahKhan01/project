@@ -1,0 +1,62 @@
+.sitemap-section {
+    background-color: #ffffff;
+    min-height: 70vh; 
+    display: flex;
+    align-items: center;
+}
+
+.sitemap-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #01411c;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.sitemap-divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #01411c 50%, #d4af37 50%);
+    margin: 0 auto 20px auto;
+}
+
+.sitemap-subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.sitemap-card {
+    display: block;
+    width: 100%;
+    padding: 20px 10px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.sitemap-card:hover {
+    background-color: #f8f9fa;
+    border-color: #d4af37;
+    color: #01411c;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 767.98px) {
+    .sitemap-title {
+        font-size: 32px;
+    }
+    .sitemap-card {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+}
